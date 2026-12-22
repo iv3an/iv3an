@@ -1,7 +1,7 @@
 
 # Hey
 
-Im iwan ,a Computer Science student interested in software development and blue team security.
+Im iwan , a Computer Science student interested in software development and blue team security.
 
 <a href="https://www.linkedin.com/in/iwan-outmani/">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" />
