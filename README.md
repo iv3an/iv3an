@@ -1,7 +1,7 @@
 
 # Hey, I'm Iwan
 
-Computer Science student interested in software development, cybersecurity, and game development.
+Computer Science student interested in software development, and blue team security.
 
 ## Tech Stack
 
