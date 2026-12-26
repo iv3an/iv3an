@@ -22,5 +22,4 @@ Im iwan , a Computer Science student interested in software development and blue
 
 ## Certifications
 
-- CompTIA Security+ — In Progress
-
+- CompTIA Security+
