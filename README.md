@@ -7,10 +7,10 @@ I'm Iwan, a Computer Science student interested in software development and blue
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" alt="LinkedIn" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://iwanoutmani.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/🌐_Portfolio-18181B?style=flat-square&logoColor=white" alt="Portfolio" />
 </a>
 
 ## Tech Stack
