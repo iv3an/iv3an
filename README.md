@@ -9,8 +9,8 @@ I'm Iwan, a Computer Science student interested in software development and blue
 
 <br/><br/>
 
-<a href="https://iwanoutmani.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-18181B?style=flat-square&logoColor=white" alt="Portfolio" />
+<a href="https://iwanoutmani.vercel.app/" target="_blank">
+  <img src="./portfolio.svg" alt="Portfolio" width="146" />
 </a>
 
 ## Tech Stack
@@ -31,4 +31,4 @@ I'm Iwan, a Computer Science student interested in software development and blue
 
 ## Certifications
 
-- CompTIA Security+ (In Progress)
+- CompTIA Security+ 
