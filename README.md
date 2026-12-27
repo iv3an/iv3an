@@ -6,7 +6,6 @@ I'm Iwan, a Computer Science student interested in software development and blue
 <a href="https://www.linkedin.com/in/iwan-outmani/">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" alt="LinkedIn" />
 </a>
-
 <br/><br/>
 
 <a href="https://iwanoutmani.vercel.app/" target="_blank">
