@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="38" viewBox="0 0 146 38">
+  <rect x="0.5" y="0.5" width="145" height="37" rx="18.5"
+        fill="#17191E" stroke="#424650"/>
+  <g transform="translate(15 11)" fill="none" stroke="#D6E4FF"
+     stroke-width="1.5" stroke-linecap="round">
+    <circle cx="8" cy="8" r="7"/>
+    <path d="M1 8h14M8 1c-4 4-4 10 0 14M8 1c4 4 4 10 0 14"/>
+  </g>
+  <text x="43" y="24" fill="#FFFFFF"
+        font-family="Arial, sans-serif"
+        font-size="13" font-weight="600">Portfolio</text>
+  <path d="M123 19h9m-4-4 4 4-4 4"
+        stroke="#A8B5C8" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
