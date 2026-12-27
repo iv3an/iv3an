@@ -7,15 +7,11 @@ I'm Iwan, a Computer Science student interested in software development and blue
 <a href="https://www.linkedin.com/in/iwan-outmani/">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" alt="LinkedIn" />
 </a>
-
 <br/><br/>
-
-<a href="https://iwanoutmani.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit_My_Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
+<a href="https://iwanoutmani.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
-
 ## Tech Stack
-
 <p>
   <img src="https://cdn.simpleicons.org/python/3776AB" width="28" alt="Python" />
   &nbsp;&nbsp;
