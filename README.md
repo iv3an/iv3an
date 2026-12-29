@@ -1,5 +1,5 @@
 
-# Hey 👋
+# Hey 
 
 I'm Iwan, a Computer Science student interested in software development and blue team security.
 
